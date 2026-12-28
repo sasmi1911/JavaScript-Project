@@ -1,0 +1,13 @@
+body{font-family:Arial,sans-serif;background:#f3f6fb;color:#1d2939;max-width:900px;margin:auto;padding:12px}
+header{background:#1f4e8c;color:#fff;padding:18px;font-size:24px;border-radius:8px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+#doc{background:#fff;color:#1f4e8c;font-size:15px;font-weight:bold;padding:9px 16px;border-radius:5px;text-decoration:none}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.cards div,section[id]:not(.cards){background:#fff;border-radius:8px;padding:14px;margin-top:12px;box-shadow:0 1px 3px #0002}
+b{display:block;font-size:22px;margin-top:8px;color:#1f4e8c}
+h2{margin:0 0 10px;font-size:18px}
+form,.bar,.charts{display:flex;flex-wrap:wrap;gap:8px}
+input,select,button{padding:9px;border:1px solid #bcc7d6;border-radius:5px}
+button{background:#1f4e8c;color:#fff;cursor:pointer}
+table{width:100%;border-collapse:collapse;margin-top:8px}td,th{border-bottom:1px solid #e4e9f0;padding:7px;text-align:left}
+progress{width:100%;height:16px}canvas{max-width:100%}
+@media(max-width:600px){.cards{grid-template-columns:1fr 1fr}td,th{font-size:13px;padding:4px}}

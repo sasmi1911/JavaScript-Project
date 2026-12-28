@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Personal Financial Dashboard</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <!-- Header with Document button, and summary cards -->
+  <div id="home">
+    <header>
+      <span>Personal Financial Dashboard</span>
+      <a id="doc" href="./documentation.pdf" target="_blank">Document</a>
+    </header>
+    <section class="cards">
+      <div>Total Income<b id="inc"></b></div>
+      <div>Total Expense<b id="exp"></b></div>
+      <div>Balance<b id="bal"></b></div>
+      <div>Savings Goal Saved<b id="sav"></b></div>
+    </section>
+  </div>
+
+  <section id="add">
+    <h2>Add Transaction</h2>
+    <form id="form">
+      <select id="type">
+        <option value="expense">Expense</option>
+        <option value="income">Income</option>
+      </select>
+      <input id="amount" type="number" min="1" placeholder="Amount">
+      <select id="category">
+        <option>Food</option>
+        <option>Rent</option>
+        <option>Travel</option>
+        <option>Shopping</option>
+        <option>Salary</option>
+      </select>
+      <input id="date" type="date">
+      <input id="note" placeholder="Note">
+      <button>Add</button>
+    </form>
+  </section>
+
+  <section id="list">
+    <h2>Transactions</h2>
+    <div class="bar">
+      <select id="filter">
+        <option value="">All categories</option>
+        <option>Food</option>
+        <option>Rent</option>
+        <option>Travel</option>
+        <option>Salary</option>
+      </select>
+      <button id="csv">Export CSV</button>
+    </div>
+    <table>
+      <thead>
+        <tr><th>Date</th><th>Category</th><th>Note</th><th>Amount</th><th></th></tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </section>
+
+  <section id="plan">
+    <h2>Budgets and Savings Goal</h2>
+    <div id="budgets"></div>
+  </section>
+
+  <section id="charts">
+    <h2>Charts and Reports</h2>
+    <div class="charts">
+      <canvas id="pie" width="420" height="240"></canvas>
+      <canvas id="cols" width="300" height="240"></canvas>
+    </div>
+  </section>
+
+  <script src="./script.js"></script>
+</body>
+</html>
